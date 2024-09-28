@@ -5,3 +5,4 @@
 - 2024-09-25: fix nonce handling in mint
 - 2024-09-25: fix royalty calculation
 - 2024-09-26: add tests for the allowlist
+- 2024-09-28: add batch mint support
