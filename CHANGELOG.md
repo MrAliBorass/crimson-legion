@@ -7,3 +7,4 @@
 - 2024-09-26: add tests for the allowlist
 - 2024-09-28: add batch mint support
 - 2024-09-28: add CI workflow
+- 2024-09-28: document deployment steps
