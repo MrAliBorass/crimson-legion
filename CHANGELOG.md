@@ -8,3 +8,4 @@
 - 2024-09-28: add batch mint support
 - 2024-09-28: add CI workflow
 - 2024-09-28: document deployment steps
+- 2024-10-03: clean up unused imports
