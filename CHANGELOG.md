@@ -10,3 +10,4 @@
 - 2024-09-28: document deployment steps
 - 2024-10-03: clean up unused imports
 - 2024-10-03: reduce contract size
+- 2024-10-04: optimize tokenURI loop
